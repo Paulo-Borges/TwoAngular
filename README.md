@@ -1,27 +1,62 @@
-# TwoAngular
+# TwoAngular 🚀
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
+Aplicação frontend desenvolvida em **Angular 17** focada em autenticação e interface de login moderna e reutilizável.
 
-## Development server
+## 📌 Sobre o Projeto
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+O **TwoAngular** é uma aplicação web construída utilizando componentes _standalone_ do Angular 17. O projeto inclui um layout reutilizável de autenticação, componentes customizados para formulários utilizando `ControlValueAccessor` e integração com serviço de autenticação HTTP.
 
-## Code scaffolding
+## 🛠️ Tecnologias e Recursos
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- **Angular 17** (Standalone Components)
+- **Reactive Forms** (`FormGroup`, `FormControl`, `Validators`)
+- **ControlValueAccessor** (para o componente de input reutilizável `PrimaryInputComponent`)
+- **Angular Router**
+- **HttpClient** e **RxJS**
+- **SASS / SCSS** para estilização
 
-## Build
+## 📂 Estrutura do Projeto
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+```
+src/
+├── app/
+│   ├── components/
+│   │   ├── default-login/       # Componente de layout reutilizável para Login/SignUp
+│   │   └── primary-input/       # Componente customizado de input integrado com Reactive Forms
+│   ├── pages/
+│   │   └── login/               # Página de Login
+│   ├── services/
+│   │   └── login.service.ts     # Serviço de autenticação HTTP
+│   ├── types/
+│   │   └── login-response.type.ts
+│   ├── app.component.ts
+│   ├── app.config.ts            # Configurações de provedores (Rotas, HttpClient, etc.)
+│   └── app.routes.ts            # Mapeamento de rotas
+├── assets/                       # Ícones e imagens
+└── styles.scss                   # Estilos globais
+```
 
-## Running unit tests
+## 🚀 Como Executar o Projeto
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+1. **Instalar as dependências:**
 
-## Running end-to-end tests
+   ```bash
+   npm install
+   ```
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+2. **Iniciar o servidor de desenvolvimento:**
 
-## Further help
+   ```bash
+   npm start
+   # ou
+   ng serve
+   ```
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+3. **Acessar a aplicação:**
+   Navegue para `http://localhost:4200/login`.
+
+## 📜 Scripts Disponíveis
+
+- `npm start` / `ng serve`: Inicia o servidor local de desenvolvimento.
+- `npm run build` / `ng build`: Compila o projeto para produção na pasta `dist/`.
+- `npm test` / `ng test`: Executa os testes unitários via Karma.
